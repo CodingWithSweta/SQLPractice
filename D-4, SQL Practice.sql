@@ -1,3 +1,5 @@
+-- Create Table employee
+
 CREATE TABLE employee(
 		employee_id SERIAL PRIMARY KEY,
 		name VARCHAR(100) NOT NULL,
@@ -9,12 +11,15 @@ CREATE TABLE employee(
 
 SELECT * FROM employee;
 
+-- Insert data in Table
 INSERT INTO employee(name, position, department, hire_date, salary)
 		VALUES('Ajit Sharma','Data Analyst','Data Science', '2022-05-15',65000.00),
 			  ('Priya Kumari','Software Engineer','IT','2021-09-21',75000.00),
 			  ('Rajesh Desai','HR Manager','Human Resources','2019-03-10',82000.00),
 			  ('Sneha Patel','Marketing Specialist','Marketing','2020-11-25',58000.00),
 			  ('Vikram Singh','Sales Executive','Sales','2023-02-12',62000.00);
+
+-- Data delete in Table employee
 
 TRUNCATE TABLE employee;
 
